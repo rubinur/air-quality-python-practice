@@ -1,0 +1,9 @@
+# Data files created by the scripts
+*.nc
+*.h5
+
+# Editor and system files
+*.swp
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
